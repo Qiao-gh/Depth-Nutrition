@@ -54,7 +54,7 @@ Here we release the checkpoints and prediction results (mean absolute percentage
 | Method | Calories | Mass | Fat | Carb. | Protein | Mean |
 |---|---:|---:|---:|---:|---:|---:|
 | Paper result | `13.27` | `9.94` | `20.32` | `20.43` | `19.76` | `16.74` |
-| Released checkpoint | `13.31` | `9.95` | `20.55` | `20.76` | `18.93` | `16.70` |
+| Released checkpoint | `13.27` | `9.86` | `20.22` | `20.09` | `18.56` | `16.40` |
 
 ---
 
