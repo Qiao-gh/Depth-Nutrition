@@ -311,10 +311,10 @@ class ResNet(nn.Module):
 class RGBD_Fusion(nn.Module):
     def __init__(self):
         super(RGBD_Fusion, self).__init__()
-        self.smooth1 = nn.Conv2d(128, 512, kernel_size=3, stride=1, padding=1)
-        self.smooth2 = nn.Conv2d(256, 512, kernel_size=3, stride=1, padding=1)
-        self.smooth3 = nn.Conv2d(640, 512, kernel_size=3, stride=1, padding=1)
-        self.smooth4 = nn.Conv2d(1024, 512, kernel_size=3, stride=1, padding=1)
+        self.smooth1 = nn.Conv2d(128, 512, kernel_size=1, stride=1, padding=1)
+        self.smooth2 = nn.Conv2d(256, 512, kernel_size=1, stride=1, padding=1)
+        self.smooth3 = nn.Conv2d(640, 512, kernel_size=1, stride=1, padding=1)
+        self.smooth4 = nn.Conv2d(1024, 512, kernel_size=1, stride=1, padding=1)
 
         self.avgpool_1 = nn.AdaptiveAvgPool2d((1, 1))
         self.avgpool_2 = nn.AdaptiveAvgPool2d((1, 1))
